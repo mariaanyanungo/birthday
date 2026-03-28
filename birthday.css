@@ -1,0 +1,142 @@
+
+    
+
+
+h1{
+    font-family: Arial;
+    font-size: 50px;
+    text-align: center;
+   
+}
+
+
+.main{
+    color: black;
+    background-color: pink;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    gap: 10px;
+    flex-wrap: wrap;
+    
+
+
+}
+.hbar{
+    
+    height: 10vh;
+    width: 60vw;
+    background-color: hotpink;
+}
+.stuff{
+    flex-direction: row;
+    display: flex;
+    height: 20vh;
+    width: 80vw;
+    gap: 5px;
+}
+.message{
+    font-size: large;
+    text-align: center;
+    padding-top: 10vh;
+    padding-right: 210px;
+    width: 90vw;
+    background-color: hotpink;
+    flex: 1;
+    clip-path: polygon(50% 0%,
+ 61% 35%,
+ 98% 35%,
+ 68% 57%,
+ 79% 91%,
+ 50% 70%,
+ 21% 91%,
+ 32% 57%,
+ 2% 35%,
+ 39% 35%);
+
+ 
+}
+
+
+.pics{
+
+    
+    height: 20vh;
+    width: 90vw;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+.one, .two, .three, .four {
+    flex: 1;
+    border-radius: 50%;
+   
+    
+}
+.one img , .two img , .three img, .four img{
+    flex: 1;
+    border-radius: 50%;
+    height: 20vh;
+    
+  
+    
+
+
+}
+.a, .b, .c, .d{
+    flex: 1;
+    border-radius: 50%;
+
+    
+}
+
+.a img, .b img, .c img, .d img{
+    flex: 1;
+    border-radius: 50%;
+    height: 20vh;
+}
+
+@media screen and ( max-width:600px) {
+    h1{
+        font-size: small;
+
+    }
+    .main{
+        background-color: white;
+        margin: 5px;
+        gap: 5px;
+        flex-wrap: wrap;
+        height: 100vh;
+       flex-direction: row;
+       width: 80vw;
+       align-items: center;
+
+       
+
+    }
+  .message{
+    font-size: small;
+    height: 100vh;
+    clip-path: polygon(
+        10% 10%,
+        110% 20%,
+        100% 100%,
+        10% 70%) ;
+    
+    text-align: top;
+    display: flex;
+    flex-direction: column;      
+    justify-content: center;   
+    align-items: flex-end;       
+    padding: 10px;
+    
+}
+  .stuff{flex-direction: column; padding-right: 0; height: 100vh;}
+  .pics{flex-direction: column; height: 100vh;}
+}
+
+    
