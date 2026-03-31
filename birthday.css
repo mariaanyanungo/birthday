@@ -38,6 +38,7 @@ h1{
     height: 20vh;
     width: 80vw;
     gap: 5px;
+    
 }
 .message{
     font-size: large;
@@ -139,4 +140,13 @@ h1{
   .pics{flex-direction: column; height: 100vh;}
 }
 
+@media screen and (max-width: 1200px) {
+    .stuff {
+        flex-wrap: wrap;
+    }
+
+    .one, .two, .three, .four {
+        width: 50%;
+    }
+}
     
